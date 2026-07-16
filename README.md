@@ -1,4 +1,4 @@
-# HR-Attrition-Analysis-Dashbaord
+# HR-Attrition-Analysis-Dashboard
 ## Project Overview
 This project analyzes employee attrition using MIcrosoft Excel. The dashboard provides insights into employee turnover trends and identifies the key factors influencing attrition.
 
